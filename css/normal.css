@@ -97,8 +97,9 @@ height:5fr;
 }*/
 
 div{
-
-  padding:1em;
-  margin: top 1fr;
+  background-attachment: fixed;
+  background-position: center; 
+  padding:10px;
   background-color:brown ;
+  margin-top: 30px;
 }
