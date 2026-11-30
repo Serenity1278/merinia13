@@ -75,6 +75,7 @@ footer {
 
 main{ 
   display: grid;
+  place-items: center;
   grid-template-columns:1fr 1fr 1fr;
   grid-template-rows: auto;
   /*
@@ -92,7 +93,8 @@ article{
 padding: 1em;
 background-color:white;
 width:1fr;
-height:1fr;
+max-width:15em;
+height:auto;
 text-align: center;
 background-position: center;
 }
@@ -129,7 +131,7 @@ h3{
 Img{
  width:100%;
   height:auto;
-  max-width: 40em;
+  max-width: 15em;
   display:flex;
 align-items: center;
 margin: auto;
