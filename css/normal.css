@@ -103,3 +103,8 @@ div{
   background-color:brown ;
   margin-top: 30px;
 }
+Img{
+  position: fixed;
+ background-position: right;
+ 
+}
