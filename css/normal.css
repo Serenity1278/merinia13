@@ -78,8 +78,8 @@ main{
   grid-template-columns:1fr 1fr 1fr;
   grid-template-columns: repeat( auto-fit, minmax(150px, 1fr) );
   gap:10px;
-margin-left: auto;
-margin-left: auto;
+margin-left:auto;
+margin-right: auto;
 justify-content: center;
 
 }
@@ -90,12 +90,27 @@ article{
 padding: 1em;
 background-color:white;
 width:1fr;
-max-width:200px;
+max-width: fit-content;
 height:1fr;
 text-align: center;
 background-position: center;
-
 }
+/*article{
+  display: grid;
+  grid-template-columns:1fr 1fr 1fr;
+  gap:10px;
+margin-left:auto;
+margin-right: auto;
+padding: 1em;
+background-color:white;
+width:1fr;
+max-width: 300px ;
+height:1fr;
+text-align: center;
+place-items:center ;
+}
+*/
+
 /*article:nth-of-type(4){
   color:blue;
   background-color: brown;
@@ -113,6 +128,7 @@ h3{
 Img{
  width:100%;
   height:auto;
+  max-width: 40em;
   display:flex;
 align-items: center;
 margin: auto;
