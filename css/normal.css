@@ -84,6 +84,7 @@ main{
 margin-left:auto;
 margin-right: auto;
 justify-content: center;
+text-align: left;
 
 }
 /**************************
@@ -95,7 +96,7 @@ background-color:white;
 width:1fr;
 max-width:15em;
 height:auto;
-text-align: center;
+text-align: left;
 background-position: center;
 }
 /*article{
