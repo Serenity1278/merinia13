@@ -115,3 +115,17 @@ f<img width="1536" height="2040" alt="WhatsApp Image 2026-11-26 at 23 35 30 (1)"
     <img width="1470" height="956" alt="Scherm­afbeelding 2026-11-27 om 09 15 26" src="https://github.com/user-attachments/assets/06fe4fb6-0d73-4d68-88b2-40427e0ca8c7" />
 <b></b>
 <p></p>
+<h2>maandag 30 november</h2>
+<b>checkout</b>
+
+<h2>dinsdag 1 december</h2>
+
+<h2>woensdag 2 december</h2>
+<b>Dark paterns in Instagram</b>
+<p> Eerst hebben we een paar dark patterns (of patterns die op de grens zitten) op geschreven.</p>
+<img width="1536" height="2040" alt="WhatsApp Image 2026-12-02 at 09 42 24 (1)" src="https://github.com/user-attachments/assets/a050cab3-5940-4171-93ab-c357a8b75683" />
+
+<p>Daarna hebben we wireframes en wireflows te maken.</p>
+<img width="1536" height="2040" alt="WhatsApp Image 2026-12-02 at 09 42 24" src="https://github.com/user-attachments/assets/3102c540-5338-4b4e-b41d-eab8a64a2dfe" />
+<p> Ik was aan het proberen om de foto's dezelfde groote te maken</p>
+<img width="1470" height="956" alt="Scherm­afbeelding 2026-12-02 om 09 53 30" src="https://github.com/user-attachments/assets/5ec3033b-7f7d-4ee1-981b-3b6b6c33bac5" />
