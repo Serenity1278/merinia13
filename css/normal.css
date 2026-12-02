@@ -24,6 +24,8 @@ background-size:cover;*/
     light-dark(oklch(56.74% 0.2372 268.785), oklch(15.041% 0.08096 289.15)))fixed center;
 background-repeat: no-repeat;
 background-size:cover;
+overflow-x: hidden;
+  overflow-y: scroll; 
 
 }
 h1{
@@ -78,11 +80,12 @@ main{
   place-items: center;
   grid-template-columns:1fr 1fr 1fr;
   grid-template-rows: auto;
-  /*
-  grid-template-columns: repeat( auto-fit, minmax(150px, 1fr) );*/
+  grid-template-columns: repeat( auto-fit, minmax(200px, 1fr) );
   gap:10px;
 margin-left:auto;
 margin-right: auto;
+margin-top:10px;
+margin-bottom: 10px;
 justify-content: center;
 text-align: left;
 
@@ -93,11 +96,13 @@ text-align: left;
 article{
 padding: 1em;
 background-color:white;
-width:1fr;
+width:100%;
 max-width:15em;
+ /*min-width: 1fr;*/
 height:auto;
 text-align: left;
 background-position: center;
+
 }
 /*article{
   display: grid;
@@ -131,6 +136,7 @@ h3{
 }
 Img{
  width:100%;
+ /*min-width: 150px;*/
   height:auto;
   max-width: 15em;
   display:flex;
