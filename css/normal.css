@@ -139,8 +139,10 @@ place-items:center ;
 
 }*/
 .zwaard{
-height:10px;
-width:200px;
+  position: relative;
+height: 50px;
+width:20px;
+
 }
 
 h3{
