@@ -29,7 +29,7 @@ overflow-x: hidden;
 
 }
 h1{
-  color:blueviolet;
+  color:black;
 }
 
 /**************************
@@ -62,6 +62,9 @@ body {
 header {
   color:black;
 }
+.serie{
+  
+}
 
 /**************************
 * MARK: Footer
@@ -82,10 +85,11 @@ main{
   grid-template-rows: auto;
   grid-template-columns: repeat( auto-fit, minmax(200px, 1fr) );
   gap:10px;
-margin-left:auto;
+  Margin:10px auto 10px auto;
+/*margin-left:auto;
 margin-right: auto;
 margin-top:10px;
-margin-bottom: 10px;
+margin-bottom: 10px;*/
 justify-content: center;
 text-align: left;
 
@@ -102,6 +106,16 @@ max-width:15em;
 height:auto;
 text-align: left;
 background-position: center;
+
+}
+.poster{
+ width:100%;
+ /*min-width: 150px;*/
+  height:auto;
+  max-width: 15em;
+  display:flex;
+align-items: center;
+margin: auto;
 
 }
 /*article{
@@ -126,23 +140,39 @@ place-items:center ;
   position:static
 
 }*/
+.zwaard{
+height:10px;
+width:200px;
+}
 
 h3{
   background-attachment: fixed;
-  background-position: center; 
-  padding:10px;
-  background-color:brown ;
+  background-color: brown;
   margin-top: 30px;
+  text-align: left;
+  padding-bottom: 20em;
 }
-Img{
- width:100%;
- /*min-width: 150px;*/
-  height:auto;
-  max-width: 15em;
-  display:flex;
-align-items: center;
-margin: auto;
+.games{
+ /* display:grid;
+grid-template-rows: 1fr 1fr;*/
+display:flex;
+ align-items:center;
+position:relative;
+margin-right: 320px;
+margin-left:320px;
+padding-bottom: 2em;
+padding-left: 100px;
+height:auto;
+background-color: white;
+bottom: 350px ;
+align-content: left;
+
 
 }
-.zwaard{
+.foto{
+ margin: 10px 10px 10px 10px;
+  width:100%;
+  align-items: left;
+  max-width: 15em;
 }
+
