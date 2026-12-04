@@ -122,6 +122,7 @@ f<img width="1536" height="2040" alt="WhatsApp Image 2026-11-26 at 23 35 30 (1)"
 <b>checkout</b>
 
 <h2>dinsdag 1 december</h2>
+
 <B></B>
 
 <h2>woensdag 2 december</h2>
@@ -144,5 +145,12 @@ f<img width="1536" height="2040" alt="WhatsApp Image 2026-11-26 at 23 35 30 (1)"
 <h2>Donderdag 3 december</h2>
 <d>Mastersword afmaken</d>
 <p>Ik heb vandaag mijn tekening bijna afgemaakt</p>
+<img width="1470" height="956" alt="Scherm­afbeelding 2026-12-04 om 08 11 52" src="https://github.com/user-attachments/assets/64044678-d622-4e55-82db-c99f65b6e388" />
+<img width="1470" height="956" alt="Scherm­afbeelding 2026-12-04 om 08 25 03" src="https://github.com/user-attachments/assets/23df1d1f-0024-4864-9506-2027348e96bc" />
+
+
+
+<img width="406" height="583" alt="Scherm­afbeelding 2026-12-04 om 12 08 16" src="https://github.com/user-attachments/assets/1cf93a14-dc28-4919-9c0b-1e13cff80592" />
+
 
 
