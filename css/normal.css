@@ -14,22 +14,23 @@
 **************************/
 
 html {
-
   /*color-scheme: light dark;*/
   /*background: linear-gradient(rgb(236, 241, 255), rgb(29, 32, 205)) no-repeat;
 background-size:cover;*/
   background: linear-gradient(
-    180deg in oklch,
-    light-dark(oklch(83.71% 0.0701 274.064), oklch(0.32 0.14 275)),
-    light-dark(oklch(56.74% 0.2372 268.785), oklch(15.041% 0.08096 289.15)))fixed center;
-background-repeat: no-repeat;
-background-size:cover;
-overflow-x: hidden;
-  overflow-y: scroll; 
-
+      180deg in oklch,
+      light-dark(oklch(83.71% 0.0701 274.064), oklch(0.32 0.14 275)),
+      light-dark(oklch(56.74% 0.2372 268.785), oklch(15.041% 0.08096 289.15))
+    )
+    fixed center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  overflow-x: hidden;
+  overflow-y: scroll;
+  color: black;
 }
-h1{
-  color:black;
+h1 {
+  color: black;
 }
 
 /**************************
@@ -48,7 +49,7 @@ img {
 
 body {
   font-family: "Comic Relief", system-ui;
- 
+
   /*background-color:
   linear-gradient(
   var(--rgb(187, 187, 215))
@@ -60,61 +61,57 @@ body {
 **************************/
 
 header {
-  color:black;
+  color: black;
 }
-
 
 /**************************
 * MARK: Footer
 **************************/
 
 footer {
-  color:black;
+  color: black;
 }
 
 /**************************
 * MARK: Main 
 **************************/
 
-main{ 
+main {
   display: grid;
   place-items: center;
-  grid-template-columns:1fr 1fr 1fr;
+  grid-template-columns: 1fr 1fr 1fr;
   grid-template-rows: auto;
-  grid-template-columns: repeat( auto-fit, minmax(200px, 1fr) );
-  gap:10px;
-  Margin:10px auto 10px auto;
-/*margin-left:auto;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 10px;
+  margin: 10px auto 10px auto;
+  /*margin-left:auto;
 margin-right: auto;
 margin-top:10px;
 margin-bottom: 10px;*/
-justify-content: center;
-text-align: left;
-
+  justify-content: center;
+  text-align: left;
 }
 /**************************
 * MARK: Section ...
 **************************/
-article{
-padding: 1em;
-background-color:white;
-width:100%;
-max-width:15em;
- /*min-width: 1fr;*/
-height:auto;
-text-align: left;
-background-position: center;
-
-}
-.poster{
- width:100%;
- /*min-width: 150px;*/
-  height:auto;
+article {
+  padding: 1em;
+  background-color: white;
+  width: 100%;
   max-width: 15em;
-  display:flex;
-align-items: center;
-margin: auto;
-
+  /*min-width: 1fr;*/
+  height: auto;
+  text-align: left;
+  background-position: center;
+}
+.poster {
+  width: 100%;
+  /*min-width: 150px;*/
+  height: auto;
+  max-width: 15em;
+  display: flex;
+  align-items: center;
+  margin: auto;
 }
 /*article{
   display: grid;
@@ -138,54 +135,50 @@ place-items:center ;
   position:static
 
 }*/
-.zwaard{
-   display: block;
-   position: relative;
+.zwaard {
+  display: block;
+  position: absolute;
   top: 40px;
- bottom: 100px;
+  bottom: 100px;
   margin-left: auto;
   margin-right: auto;
   width: 50%;
-  height:600px;
+  height: 600px;
   position: y 2px;
 
- /* position: relative;
+  /* position: relative;
 height: 400px;
 width:auto;
 margin-left: 300px;
 margin-right: 300px;*/
-
 }
 
-h3{
+h3 {
   background-attachment: fixed;
   background-color: brown;
   margin-top: 30px;
   text-align: left;
   padding-bottom: 20em;
 }
-.games{
- /* display:grid;
+.games {
+  /* display:grid;
 grid-template-rows: 1fr 1fr;*/
-display:flex;
- align-items:center;
-position:relative;
-margin-right: 320px;
-margin-left:320px;
-padding-bottom: 2em;
-padding-left: 100px;
-height:auto;
-background-color: white;
-bottom: 350px ;
-align-content: left;
-overflow-Y: scroll
-
-
+  display: flex;
+  align-items: center;
+  position: relative;
+  margin-right: 0px;
+  margin-left: 0px;
+  padding-bottom: 0em;
+  padding-left: 100px;
+  height: auto;
+  background-color: white;
+  bottom: 350px;
+  align-content: left;
+  overflow-y: scroll;
 }
-.foto{
- margin: 10px 10px 10px 0px;
-  width:100%;
+.foto {
+  margin: 10px 10px 10px 0px;
+  width: 100%;
   align-items: left;
   max-width: 15em;
 }
-
