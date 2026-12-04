@@ -113,12 +113,16 @@ f<img width="1536" height="2040" alt="WhatsApp Image 2026-11-26 at 23 35 30 (1)"
 <p> Nadat het mij niet lukte om het bruine blokje los van de grid blokjes te zetten, had ik het vandaag opnieuw geprobeert en had ik het opgelost.
 </p>
     <img width="1470" height="956" alt="Scherm­afbeelding 2026-11-27 om 09 15 26" src="https://github.com/user-attachments/assets/06fe4fb6-0d73-4d68-88b2-40427e0ca8c7" />
-<b></b>
+<b>schets mastersword(legend of zelda)</b>
+<img width="1470" height="956" alt="Scherm­afbeelding 2026-11-29 om 17 52 20" src="https://github.com/user-attachments/assets/4b85d58c-8db9-4efb-a5ee-1bca30197537" />
+<img width="1470" height="956" alt="Scherm­afbeelding 2026-11-29 om 18 25 30" src="https://github.com/user-attachments/assets/3f26888b-4c55-40f6-b6d5-5839770f3b83" />
+
 <p></p>
 <h2>maandag 30 november</h2>
 <b>checkout</b>
 
 <h2>dinsdag 1 december</h2>
+<B></B>
 
 <h2>woensdag 2 december</h2>
 <b>Dark paterns in Instagram</b>
@@ -129,3 +133,16 @@ f<img width="1536" height="2040" alt="WhatsApp Image 2026-11-26 at 23 35 30 (1)"
 <img width="1536" height="2040" alt="WhatsApp Image 2026-12-02 at 09 42 24" src="https://github.com/user-attachments/assets/3102c540-5338-4b4e-b41d-eab8a64a2dfe" />
 <p> Ik was aan het proberen om de foto's dezelfde groote te maken</p>
 <img width="1470" height="956" alt="Scherm­afbeelding 2026-12-02 om 09 53 30" src="https://github.com/user-attachments/assets/5ec3033b-7f7d-4ee1-981b-3b6b6c33bac5" />
+
+<b>Checkout</b>
+<b>Wat is een wireflow en wat heb je er aan?</b>
+<p>Een wireflow laat zien hoe je wil dat je website werkt, dus dan laat je zien aan de hand van een schets welke knop je naar welke pagina zal brengen en met welke animatie.</p>
+<b>Wat zijn dark UX patterns? Geef drie voorbeelden...</b>
+<p>dark patterns zijn patronen om zo te zorgen dat de gebruiker iets tegen hen wil in doet(nagging, fake urgency) of achter de rug om van de gebruiker iets doen dat niet vermeld is ergens( hidden costs)</p>
+<b>Waar moet je als ontwerper rekening mee houden bij het maken van een human consent component?</b>
+<p></p>
+<h2>Donderdag 3 december</h2>
+<d>Mastersword afmaken</d>
+<p>Ik heb vandaag mijn tekening bijna afgemaakt</p>
+
+
