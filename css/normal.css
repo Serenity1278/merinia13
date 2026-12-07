@@ -19,8 +19,8 @@ html {
 background-size:cover;*/
   background: linear-gradient(
       180deg in oklch,
-      light-dark(oklch(83.71% 0.0701 274.064), oklch(0.32 0.14 275)),
-      light-dark(oklch(56.74% 0.2372 268.785), oklch(15.041% 0.08096 289.15))
+      light-dark(oklch(56.74% 0.2372 268.785), oklch(15.041% 0.08096 289.15)),
+      light-dark(oklch(83.71% 0.0701 274.064), oklch(0.32 0.14 275))
     )
     fixed center;
   background-repeat: no-repeat;
@@ -138,13 +138,14 @@ place-items:center ;
 .zwaard {
   display: block;
   position: absolute;
-  top: 40px;
+  top: 300px;
   bottom: 100px;
-  margin-left: auto;
-  margin-right: auto;
+  right: 300px;
   width: 50%;
   height: 600px;
-  position: y 2px;
+  width: 100%;
+  max-width: 30em;
+  min-width: 15em;
 
   /* position: relative;
 height: 400px;
@@ -156,7 +157,7 @@ margin-right: 300px;*/
 h3 {
   background-attachment: fixed;
   background-color: brown;
-  margin-top: 30px;
+  margin-top: 300px;
   text-align: left;
   padding-bottom: 20em;
 }
