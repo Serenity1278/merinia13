@@ -8,13 +8,18 @@
   font-weight: 400;
   font-style: normal;
 }
+:root {
+  color-scheme: light dark;
+  --light-color: black;
+  --dark-color: white;
+}
 
 /**************************
 * MARK: Custom properties
 **************************/
 
 html {
-  /*color-scheme: light dark;*/
+  color: light-dark(var(--light-color), var(--dark-color));
   /*background: linear-gradient(rgb(236, 241, 255), rgb(29, 32, 205)) no-repeat;
 background-size:cover;*/
   background: linear-gradient(
@@ -105,9 +110,6 @@ article {
   height: auto;
   text-align: left;
   background-position: center;
-  color:
-    light-dark white,
-    black;
 }
 .poster {
   width: 100%;
