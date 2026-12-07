@@ -135,17 +135,29 @@ place-items:center ;
   position:static
 
 }*/
+.container {
+  position: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  place-items: center;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}
 .zwaard {
   display: block;
-  position: absolute;
-  top: 300px;
-  bottom: 100px;
-  right: 300px;
-  width: 50%;
-  height: 600px;
-  width: 100%;
-  max-width: 30em;
+  z-index: 1;
   min-width: 15em;
+  max-width: 25em;
+  width: 100%;
+  /* position: absolute;
+  text-align: center;
+
+  top: 32em;
+  bottom: 10em;
+  right: 10em;
+  left: 40em;
+  width: 100%;
+  height: auto;
+  max-width: 25em;
+  min-width: 15em;*/
 
   /* position: relative;
 height: 400px;
