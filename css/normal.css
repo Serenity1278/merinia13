@@ -32,9 +32,6 @@ background-size:cover;*/
   background-size: cover;
   overflow-x: hidden;
   overflow-y: scroll;
-  color:
-    light-dark black,
-    white;
 }
 h1 {
   color: black;
