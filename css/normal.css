@@ -139,13 +139,26 @@ place-items:center ;
   position:static
 
 }*/
-.container {
+.zwaard {
+  background: url(images/mastersword20.svg);
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-position: center;
+
+  /*
+  background-size: auto;
+  width: 50%;
+  align-items: center;
+  height: auto;*/
+  /*
   position: grid;
   grid-template-columns: 1fr 1fr 1fr;
   place-items: center;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));*/
 }
+/*
 .zwaard {
+
   display: block;
   z-index: 1;
   min-width: 15em;
@@ -163,17 +176,17 @@ place-items:center ;
   max-width: 25em;
   min-width: 15em;*/
 
-  /* position: relative;
+/* position: relative;
 height: 400px;
 width:auto;
 margin-left: 300px;
-margin-right: 300px;*/
-}
+margin-right: 300px;
+}*/
 
 h3 {
   background-attachment: fixed;
   background-color: brown;
-  margin-top: 300px;
+  margin-top: 10px;
   text-align: left;
   padding-bottom: 20em;
 }
