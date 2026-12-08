@@ -150,13 +150,23 @@ f<img width="1536" height="2040" alt="WhatsApp Image 2026-11-26 at 23 35 30 (1)"
 
 
 
-<img width="406" height="583" alt="Scherm­afbeelding 2026-12-04 om 12 08 16" src="https://github.com/user-attachments/assets/1cf93a14-dc28-4919-9c0b-1e13cff80592" />
+<img width="100" height="200" alt="Scherm­afbeelding 2026-12-04 om 12 08 16" src="https://github.com/user-attachments/assets/1cf93a14-dc28-4919-9c0b-1e13cff80592" />
 
 <h2>vrijdag 4 december</h2>
 <b>zelf evaluatie</b>
 <p>mijn zelf evaluatie</p>
-<img width="1080" height="1920" alt="WhatsApp Image 2026-12-07 at 13 14 52 (3)" src="https://github.com/user-attachments/assets/67b72d61-d2ab-4e38-9778-5b48b076c6f6" />
-<img width="1080" height="1920" alt="WhatsApp Image 2026-12-07 at 13 14 52 (2)" src="https://github.com/user-attachments/assets/c1dde114-9479-4fa0-a9f5-310a276900d3" />
-<img width="1080" height="1920" alt="WhatsApp Image 2026-12-07 at 13 14 52 (1)" src="https://github.com/user-attachments/assets/215650b5-e1fd-40e1-9c69-e46ca6f34559" />
-<img width="1080" height="1920" alt="WhatsApp Image 2026-12-07 at 13 14 52" src="https://github.com/user-attachments/assets/77761708-7bf5-41e9-b11f-11c99af4aac2" />
+<img width="200" height="300" alt="WhatsApp Image 2026-12-07 at 13 14 52 (3)" src="https://github.com/user-attachments/assets/67b72d61-d2ab-4e38-9778-5b48b076c6f6" />
+<img width="200" height="300" alt="WhatsApp Image 2026-12-07 at 13 14 52 (2)" src="https://github.com/user-attachments/assets/c1dde114-9479-4fa0-a9f5-310a276900d3" />
+<img width="200" height="300" alt="WhatsApp Image 2026-12-07 at 13 14 52 (1)" src="https://github.com/user-attachments/assets/215650b5-e1fd-40e1-9c69-e46ca6f34559" />
+<img width="200" height="300" alt="WhatsApp Image 2026-12-07 at 13 14 52" src="https://github.com/user-attachments/assets/77761708-7bf5-41e9-b11f-11c99af4aac2" />
+<h2>maandag 7 december</h2>
+
+<h2>dinsdag 8 december</h2>
+<b>Het zwaard in het midden zetten</b>
+<img width="400" height="200" alt="Scherm­afbeelding 2026-12-08 om 13 03 15" src="https://github.com/user-attachments/assets/d86aac47-6f50-47c4-ad2e-b2d69f867416" />
+<p></p>
+https://github.com/user-attachments/assets/8296287e-f30d-403c-a134-cd796f06a39c
+
+<img width="1470" height="956" alt="Scherm­afbeelding 2026-12-08 om 13 27 04" src="https://github.com/user-attachments/assets/127a76dd-e613-453e-aec6-4bc6de07dba7" />
+
 
