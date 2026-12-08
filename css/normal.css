@@ -140,11 +140,13 @@ place-items:center ;
 
 }*/
 .zwaard {
-  background: url(images/mastersword20.svg);
+  background-image: url(images/mastersword20.svg);
+
   background-repeat: no-repeat;
   background-attachment: fixed;
   background-position: center;
-
+  width: auto;
+  height: 400px;
   /*
   background-size: auto;
   width: 50%;
@@ -186,7 +188,7 @@ margin-right: 300px;
 h3 {
   background-attachment: fixed;
   background-color: brown;
-  margin-top: 10px;
+  margin-top: 0px;
   text-align: left;
   padding-bottom: 20em;
 }
