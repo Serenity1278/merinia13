@@ -140,13 +140,14 @@ place-items:center ;
 
 }*/
 .zwaard {
-  background-image: url(images/mastersword20.svg);
+  background-image: url(../images/mastersword20.svg);
 
   background-repeat: no-repeat;
-  background-attachment: fixed;
+
   background-position: center;
   width: auto;
   height: 400px;
+  z-index: 2;
   /*
   background-size: auto;
   width: 50%;
@@ -191,6 +192,7 @@ h3 {
   margin-top: 0px;
   text-align: left;
   padding-bottom: 20em;
+  z-index: index 2;
 }
 .games {
   /* display:grid;
