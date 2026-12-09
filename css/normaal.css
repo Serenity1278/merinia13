@@ -220,7 +220,7 @@ h3 {
   place-items: center;
   grid-template-columns: 1fr 1fr 1fr;
   grid-template-rows: auto;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(200px, 400px));
   background-color: white;
   bottom: 350px;
   height: auto;
