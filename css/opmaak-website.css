@@ -157,9 +157,7 @@ place-items:center ;
 }*/
 .zwaard {
   background-image: url(../images/mastersword20.svg);
-
   background-repeat: no-repeat;
-
   background-position: center;
   width: auto;
   height: 400px;
@@ -203,7 +201,7 @@ margin-right: 300px;
 }*/
 
 h3 {
-  color: var(--tekst-om);
+  color: var(--tekst);
   font-family: chewy;
   text-shadow: 2px;
   background-attachment: fixed;
@@ -217,9 +215,19 @@ h3 {
   border-radius: 20px 20px;
 }
 .games {
-  /* display:grid;
-grid-template-rows: 1fr 1fr;*/
-  display: flex;
+  display: grid;
+  position: relative;
+  place-items: center;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: auto;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  background-color: white;
+  bottom: 350px;
+  height: auto;
+  align-content: left;
+  margin-right: 3em;
+  margin-left: 3em;
+  /* display: flex;
   align-items: center;
   position: relative;
   margin-right: 3em;
@@ -230,10 +238,10 @@ grid-template-rows: 1fr 1fr;*/
   background-color: white;
   bottom: 350px;
   align-content: left;
-  overflow-y: scroll;
+  overflow-y: scroll;*/
 }
 .foto {
-  margin: 10px 10px 10px 0px;
+  margin: 1em 0em 1em 0em;
   width: 100%;
   align-items: left;
   max-width: 15em;
