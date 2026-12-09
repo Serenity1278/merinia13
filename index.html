@@ -6,7 +6,7 @@
     <meta name="author" content="jouw naam" />
     <meta name="color-scheme" content="dark light" />
 
-    <title>Digital garden van ...</title>
+    <title>Digital garden van</title>
     <link rel="stylesheet" href="./css/normal.css" />
 
     <!-- Voeg jouw eigen domein toe in data-page -->
@@ -16,10 +16,12 @@
       defer
     ></script>
   </head>
+  
   <body>
     <header>
       <h1>Digital garden van Serenity</h1>
-      <nav>
+      <p></p>
+      <!--<nav>
         <ul>
           <li><a href="index.html">Home</a></li>
           <li>
@@ -29,7 +31,7 @@
             >
           </li>
         </ul>
-      </nav>
+      </nav>-->
       <h2 class="series">Favoriete series</h2>
     </header>
 
@@ -97,20 +99,32 @@
       <img class="foto" src="images/twilight_princess.jpg" />
       <b>twilight princess </b>
     </div>
+    <button popovertarget="venster" id="Contact">Contact</button>
 
-    <footer>
-      <form action="https://api.web3forms.com/submit" method="POST">
+<div id="venster" popover>
+       <form action="https://api.web3forms.com/submit" method="POST">
         <input
           type="hidden"
           name="access_key"
           value="5ec4caab-039b-4528-a1c7-7283393fb44a"
         />
-        <input type="text" name="name" required />
-        <input type="email" name="email" required />
-        <textarea name="message" required></textarea>
+       <label>naam <input type="text" name="name" required /></label>
+       <label>Email<input type="email" name="email" required /></label>
+       <label>Bericht <textarea name="message" required></textarea></label>
         <button type="submit">Submit</button>
       </form>
-    </footer>
+      <form>
+        <legend>Even checken</legend>
+ <label>
+ <input type="checkbox"> 
+ Ik ga er mee akkoord dat je al mijn gegevens deelt met wie je ook maar wil voor welke prijs dan ook, voor altijd.
+</label>
+<label>
+ <input type="checkbox" checked> 
+ Ik heb datgene wat hierboven staat bij volle bewustzijn gelezen.
+</label>
+<button>Versturen</button>
+      </form>
   </body>
 </html>
 
