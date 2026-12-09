@@ -50,7 +50,10 @@ h1 {
 img {
   max-width: 100%;
 }
-
+h2 {
+  font-family: "chewy";
+  src: url(chewy);
+}
 body {
   font-family: "Comic Relief", system-ui;
 
