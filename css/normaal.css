@@ -33,6 +33,7 @@ background-size:cover;*/
       light-dark(oklch(56.74% 0.2372 268.785), oklch(0.32 0.14 275))
     )
     fixed center;
+
   background-repeat: no-repeat;
   background-size: cover;
   overflow-x: hidden;
@@ -58,6 +59,7 @@ img {
 }
 h2.series {
   color: var(--tekst);
+  font-size: 2em;
 }
 h2 {
   font-family: "chewy";
