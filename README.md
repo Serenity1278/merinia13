@@ -163,10 +163,33 @@ f<img width="1536" height="2040" alt="WhatsApp Image 2026-11-26 at 23 35 30 (1)"
 
 <h2>dinsdag 8 december</h2>
 <b>Het zwaard in het midden zetten</b>
-<img width="400" height="200" alt="Scherm­afbeelding 2026-12-08 om 13 03 15" src="https://github.com/user-attachments/assets/d86aac47-6f50-47c4-ad2e-b2d69f867416" />
-<p></p>
-https://github.com/user-attachments/assets/8296287e-f30d-403c-a134-cd796f06a39c
 
+<p>Ik had veel metodes geprobeert om het zwaard in het midden van het scherm te houden ook als ik  het scherm kleiner maakte alleen lukte het steeds niet.</p>
+<img width="400" height="200" alt="Scherm­afbeelding 2026-12-08 om 13 03 15" src="https://github.com/user-attachments/assets/d86aac47-6f50-47c4-ad2e-b2d69f867416" />
+https://github.com/user-attachments/assets/8296287e-f30d-403c-a134-cd796f06a39c
 <img width="1470" height="956" alt="Scherm­afbeelding 2026-12-08 om 13 27 04" src="https://github.com/user-attachments/assets/127a76dd-e613-453e-aec6-4bc6de07dba7" />
+<img width="1470" height="956" alt="Scherm­afbeelding 2026-12-04 om 11 36 52" src="https://github.com/user-attachments/assets/2cf6a635-75a9-4c35-8e2f-2dc50cbf5c66" />
+<img width="1470" height="956" alt="Scherm­afbeelding 2026-12-04 om 12 28 27" src="https://github.com/user-attachments/assets/f20257c3-4490-4144-a5c2-d9eb382549d9" />
+<img width="1470" height="956" alt="Scherm­afbeelding 2026-12-07 om 10 31 14" src="https://github.com/user-attachments/assets/92166a3f-2cce-4a00-922f-ba61bc533ff3" />
+<img width="1470" height="956" alt="Scherm­afbeelding 2026-12-09 om 11 11 26" src="https://github.com/user-attachments/assets/7cef202c-9ef6-4ee0-81ed-854abe36babe" />
+<img width="1470" height="956" alt="Scherm­afbeelding 2026-12-08 om 13 26 53" src="https://github.com/user-attachments/assets/cf991013-9c13-4756-acd6-d661ee54de2d" />
+<b>contact formulier toevoegen</b>
+<img width="1470" height="956" alt="Scherm­afbeelding 2026-12-09 om 11 53 54" src="https://github.com/user-attachments/assets/efca96ba-056e-4fbb-bbf1-c5d5b1e916f1" />
+
+<h2>woensdag 9 december</h2>
+<b>dark en light mode</b>
+<p> Ik heb een thema toegevoegt om zo makkelijk naar de kleuren te refereren, daarnaast heb ik meerdere kleuren aan gepast voor dark en light mode</p>
+<img width="471" height="157" alt="Scherm­afbeelding 2026-12-09 om 12 04 40" src="https://github.com/user-attachments/assets/83984719-509a-4734-a36c-d702ee0b125e" />
+
+<h2>donderdag 10 december</h2>
+<b>accesability</b>
+<p> ik heb een skiplink toegevoegd en getest, daarnaast heb ik getest of de website er nog logisch uit ziet als als iemand kleurenblind is</p>
+<b>form aanpassen</b>
+<p>Daarnaast heb ik vandaag de form aangepast ( ik had eerst een submit knop en een verstuur knop), nu heb ik 1 knop die werkt.</p>
+<img width="943" height="625" alt="Scherm­afbeelding 2026-12-11 om 08 22 01" src="https://github.com/user-attachments/assets/e8024617-1838-4e5f-925d-4b27fedd9faa" />
+
+
+
+
 
 
