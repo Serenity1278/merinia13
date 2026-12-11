@@ -20,6 +20,7 @@ html {
   --tekst-om: light-dark(white, black);
   --tekst-art: light-dark(black, black);
   --aarde: light-dark(rgb(165, 42, 42), rgb(104, 27, 27));
+  --anima: light-dark(none, Url(../images/mastersword20.svg));
 
   color:
     light-dark var(--tekst),
@@ -68,7 +69,7 @@ h2.series {
 }
 h2 {
   font-family: "chewy";
-  src: url(chewy);
+  src: url(../fonts/Chewy-Regular.ttf);
 }
 body {
   font-family: "Comic Relief", system-ui;
@@ -233,4 +234,8 @@ button:hover {
 }
 button:active {
   box-shadow: 0px 0px 0px;
+}
+.animatie {
+  background: var(--anima);
+  background-size: 200px;
 }
