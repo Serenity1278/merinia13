@@ -11,12 +11,13 @@
 
     <!-- Voeg jouw eigen domein toe in data-page -->
     <script
-      data-page="https://example.com"
+      data-page="https://merinia13.com"
       src="./scripts/main.js"
       defer
     ></script>
   </head>
-  
+  <a href="#main" class="skiplink">naar inhoud</a>
+
   <body>
     <header>
       <h1>Digital garden van Serenity</h1>
@@ -35,12 +36,12 @@
       <h2 class="series">Favoriete series</h2>
     </header>
 
-    <main>
+    <main id="main">
       <article>
         <img
           class="poster"
           src="images/Eureka(1).jpg"
-          alt="poster van 2006 serie Eureka, waar een groep mensen staan met technologische uitvindingen die al ..."
+          alt="poster van 2006 serie Eureka, waar een groep mensen staan met technologische uitvindingen van de toekomst"
         />
         <h2>Eureka</h2>
 <!--
@@ -63,7 +64,7 @@
           Niel caffrie is een crimineel die samen werkt met de fbi om een zaken
           op te lossen met behulp van zijn ervaringen als crimineel. .....A
          white-collar criminal agrees to help the FBI catch other white-collar
-          criminals using his expertise as an art and securities thief,
+          criminals using his expertise as an art and securities thief, 
           counterfeiter, and conman.-->
         </p>
       </article>
@@ -111,9 +112,9 @@
        <label>naam <input type="text" name="name" required /></label>
        <label>Email<input type="email" name="email" required /></label>
        <label>Bericht <textarea name="message" required></textarea></label>
-        <button type="submit">Submit</button>
+        <!--<button type="submit">Submit</button>
       </form>
-      <form>
+      <form>-->
         <legend>Even checken</legend>
  <label>
  <input type="checkbox"> 
@@ -123,7 +124,7 @@
  <input type="checkbox" > 
  Ik heb datgene wat hierboven staat bij volle bewustzijn gelezen.
 </label>
-<button>Versturen</button>
+  <button type="submit">Submit</button>
       </form>
   </body>
 </html>

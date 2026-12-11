@@ -24,9 +24,6 @@ html {
   color:
     light-dark var(--tekst),
     var(--tekst);
-
-  /*background: linear-gradient(rgb(236, 241, 255), rgb(29, 32, 205)) no-repeat;
-background-size:cover;*/
   background: linear-gradient(
       180deg in oklch,
       light-dark(oklch(83.71% 0.0701 274.064), oklch(15.041% 0.08096 289.15)),
@@ -39,7 +36,15 @@ background-size:cover;*/
   overflow-x: hidden;
   overflow-y: scroll;
 }
-
+a.skiplink {
+  position: relative;
+  z-index: 2;
+  left: -99999em;
+  top: 0;
+  &:focus {
+    left: 0;
+  }
+}
 h1 {
   color: var(--tekst);
 }
@@ -102,10 +107,6 @@ main {
   grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
   gap: 10px;
   margin: 10px auto 10px auto;
-  /*margin-left:auto;
-margin-right: auto;
-margin-top:10px;
-margin-bottom: 10px;*/
   justify-content: center;
   text-align: left;
   background: gray;
@@ -135,28 +136,7 @@ article {
   align-items: center;
   margin: auto;
 }
-/*article{
-  display: grid;
-  grid-template-columns:1fr 1fr 1fr;
-  gap:10px;
-margin-left:auto;
-margin-right: auto;
-padding: 1em;
-background-color:white;
-width:1fr;
-max-width: 300px ;
-height:1fr;
-text-align: center;
-place-items:center ;
-}
-*/
 
-/*article:nth-of-type(4){
-  color:blue;
-  background-color: brown;
-  position:static
-
-}*/
 .zwaard {
   background-image: url(../images/mastersword20.svg);
   background-repeat: no-repeat;
@@ -164,43 +144,7 @@ place-items:center ;
   width: auto;
   height: 400px;
   z-index: 2;
-  /*
-  background-size: auto;
-  width: 50%;
-  align-items: center;
-  height: auto;*/
-  /*
-  position: grid;
-  grid-template-columns: 1fr 1fr 1fr;
-  place-items: center;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));*/
 }
-/*
-.zwaard {
-
-  display: block;
-  z-index: 1;
-  min-width: 15em;
-  max-width: 25em;
-  width: 100%;
-  /* position: absolute;
-  text-align: center;
-
-  top: 32em;
-  bottom: 10em;
-  right: 10em;
-  left: 40em;
-  width: 100%;
-  height: auto;
-  max-width: 25em;
-  min-width: 15em;*/
-
-/* position: relative;
-height: 400px;
-width:auto;
-margin-left: 300px;
-margin-right: 300px;
-}*/
 
 h3 {
   color: var(--tekst);
@@ -222,25 +166,14 @@ h3 {
   place-items: center;
   grid-template-columns: 1fr 1fr 1fr;
   grid-template-rows: auto;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 400px));
+  grid-template-columns: repeat(auto-fit, minmax(200px, 14em));
   background-color: white;
   bottom: 350px;
   height: auto;
   align-content: left;
   margin-right: 3em;
   margin-left: 3em;
-  /* display: flex;
-  align-items: center;
-  position: relative;
-  margin-right: 3em;
-  margin-left: 3em;
-  padding-bottom: 0em;
-  padding-left: 100px;
-  height: auto;
-  background-color: white;
-  bottom: 350px;
-  align-content: left;
-  overflow-y: scroll;*/
+  padding-left: 10px;
 }
 .foto {
   margin: 1em 0em 1em 0em;
