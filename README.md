@@ -189,7 +189,23 @@ https://github.com/user-attachments/assets/8296287e-f30d-403c-a134-cd796f06a39c
 <img width="943" height="625" alt="Scherm­afbeelding 2026-12-11 om 08 22 01" src="https://github.com/user-attachments/assets/e8024617-1838-4e5f-925d-4b27fedd9faa" />
 
 
+<h2>vrijdag 11 december</h2>
 
 
+<h2>maandag 14 december</h2>
+<b>Leg uit wat er met de volgende termen bedoeld wordt: kerning, tracking, leading, flush-left, flush-right, centered, justified, indent, outdent, modular scale, movable type, focus punt, vijf soorten contrast, spatial tension.
+</b>
+<p>
+    
+</p>
+<b>Wat is jouw ideale regellengte (measure)? Leg uit waarom.
+</b>
+<p>
+    
+</p>
+<b>Als je in een ontwerp maar één variabele tot je beschikking had om hiërarchie aan te brengen (grootte, plaatsing, spacing, lettersoorten), welke zou je dan gebruiken en waarom?</b>
+<p>
+    
+</p>
 
 
