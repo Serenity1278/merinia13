@@ -190,6 +190,11 @@ https://github.com/user-attachments/assets/8296287e-f30d-403c-a134-cd796f06a39c
 
 
 <h2>vrijdag 11 december</h2>
+<b>retrospective</b>
+<img width="1600" height="1204" alt="WhatsApp Image 2026-12-15 at 22 08 23" src="https://github.com/user-attachments/assets/8c4c88b6-0859-48a0-896a-2940705cdcc6" />
+<img width="1600" height="1204" alt="WhatsApp Image 2026-12-15 at 22 08 24" src="https://github.com/user-attachments/assets/30683f5a-ba33-44aa-b8b8-f456ca4bfa8f" />
+<img width="1204" height="1600" alt="WhatsApp Image 2026-12-15 at 22 08 24 (1)" src="https://github.com/user-attachments/assets/eeaa97cf-adea-4cfc-af90-641b2425e4d0" />
+<img width="1204" height="1600" alt="WhatsApp Image 2026-12-15 at 22 08 24 (2)" src="https://github.com/user-attachments/assets/2c756af3-d6f0-4e07-8f43-ef4b4ea7776e" />
 
 
 <h2>maandag 14 december</h2>
