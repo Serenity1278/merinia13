@@ -3,6 +3,38 @@
   font-family: "Seraphs";
   src: url("font/SeraphsVF.woff2") format("woff2"); /* Modern Browsers */
 }
+
+a.skiplink {
+  position: absolute;
+  z-index: 2;
+  left: -99999em;
+  top: 0;
+  &:focus {
+    left: 0;
+  }
+}
+header {
+  margin: 0;
+  padding: 0;
+}
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  /*background-color: var(--nav);*/
+}
+ul li {
+  float: left;
+}
+
+ul li a {
+  display: block;
+  color: var(--tekst);
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
 /* MARK: items */
 body {
   font-family: "Seraphs";
