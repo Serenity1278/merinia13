@@ -1,9 +1,61 @@
 /* MARK: fonts */
 @font-face {
-  font-family: 'Seraphs';
-  src: url('font/SeraphsVF.woff2') format('woff2'), /* Modern Browsers */
+  font-family: "Seraphs";
+  src: url("font/SeraphsVF.woff2") format("woff2"); /* Modern Browsers */
 }
 /* MARK: items */
-body{
-  font-family: 'Seraphs';
+body {
+  font-family: "Seraphs";
+  text-align-last: center;
+}
+header {
+  text-align: center;
+}
+p {
+  font-size: 1em;
+}
+.turning {
+  animation: turning 4s ease-in-out;
+  align-items: left;
+}
+@keyframes turning {
+  0%,
+  100% {
+    transform: rotate(-18deg);
+  }
+  50% {
+    transform: rotate(18deg);
+  }
+}
+.strike {
+  position: relative;
+  color: black;
+}
+.strike::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 0;
+  height: 1px;
+  background: black;
+  animation: strike 10s linear forwards;
+}
+@keyframes strike {
+  from {
+    width: 0;
+  }
+  to {
+    width: 100%;
+  }
+}
+.fade-in {
+  animation: fade-in 2s infinite;
+}
+@keyframes fade-in {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
 }
