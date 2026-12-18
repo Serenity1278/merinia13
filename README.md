@@ -234,11 +234,16 @@ https://github.com/user-attachments/assets/8296287e-f30d-403c-a134-cd796f06a39c
 <p>
     letttersoort, want ik kan meeste lettersoorten niet lezen.
 </p>
-<h2>donderdag 17 december</h2>
-<b>experimenten met liedjes tekst </b>
+<h2>woensdag<h2>
+  <b>experimenten met liedjes tekst </b>
 <p> ik wat meer animaties toegevoegt</p>
 <img width="605" height="750" alt="Scherm­afbeelding " src="https://github.com/user-attachments/assets/a899e8f2-fa6c-49f3-b3b5-3c1ef8addc51" />
-
+    
+<h2>donderdag 17 december</h2>
 <b>navigatie bar toevoegen</b>
+<p>om naar de song tekst te gaan heb ik een navbar toegevoegt</p>
 <img width="1252" height="889" alt="Scherm­afbeelding " src="https://github.com/user-attachments/assets/e507efdc-00b6-4bc3-8508-5f22f256d677" />
+<p> Zelf vond ik het beter als de navbar wat meer minimalistisch was.</p>
+<img width="1257" height="880" alt="Scherm­afbeelding 2026-12-18 om 11 25 17" src="https://github.com/user-attachments/assets/02cc2e2d-c3b8-4a96-bda3-585f9a9a9c81" />
+
 
