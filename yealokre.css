@@ -81,7 +81,7 @@ p {
   }
 }
 .fade-in {
-  animation: fade-in 2s infinite;
+  animation: fade-in 10s infinite;
 }
 @keyframes fade-in {
   from {
