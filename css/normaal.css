@@ -147,7 +147,7 @@ article {
   height: 400px;
   z-index: 2;
 }
-
+/*legend of zelda*/
 h3 {
   color: var(--tekst);
   font-family: chewy;
@@ -178,12 +178,15 @@ h3 {
   padding-left: 10px;
 }
 .foto {
+  display: flex;
   margin: 1em 0em 1em 0em;
+  height: auto;
   width: 100%;
   align-items: left;
   max-width: 15em;
+  min-width: auto;
 }
-/*contact formulier*/
+
 label {
   display: grid;
 }
