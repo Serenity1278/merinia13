@@ -198,19 +198,47 @@ https://github.com/user-attachments/assets/8296287e-f30d-403c-a134-cd796f06a39c
 
 
 <h2>maandag 14 december</h2>
+<b>animaties</b>
+<p>ik had wat zitten experimenteren met animaties, ik liep wat fast met het doorstrepen van de tekst
+</p>
+<img width="834" height="835" alt="Scherm­afbeelding " src="https://github.com/user-attachments/assets/65ead48a-698b-4af2-93de-15e246d91db5" />
+
+
 <b>Leg uit wat er met de volgende termen bedoeld wordt: kerning, tracking, leading, flush-left, flush-right, centered, justified, indent, outdent, modular scale, movable type, focus punt, vijf soorten contrast, spatial tension.
 </b>
-<p>
-    
+<p>. <ul>
+    <li>
+        kerning: aanpassen van de ruimte tussen twee tekens
+    </li>
+    <li>
+        tracking
+    </li>
+    <li>
+        leading
+    </li>
+    <li>
+        flush-left
+    </li>
+    <li>
+        flush-right....
+    </li>
+</ul>
+   
 </p>
 <b>Wat is jouw ideale regellengte (measure)? Leg uit waarom.
 </b>
 <p>
-    
+    geen, ik kies gewoon random.
 </p>
 <b>Als je in een ontwerp maar één variabele tot je beschikking had om hiërarchie aan te brengen (grootte, plaatsing, spacing, lettersoorten), welke zou je dan gebruiken en waarom?</b>
 <p>
-    
+    letttersoort, want ik kan meeste lettersoorten niet lezen.
 </p>
+<h2>donderdag 17 december</h2>
+<b>experimenten met liedjes tekst </b>
+<p> ik wat meer animaties toegevoegt</p>
+<img width="605" height="750" alt="Scherm­afbeelding " src="https://github.com/user-attachments/assets/a899e8f2-fa6c-49f3-b3b5-3c1ef8addc51" />
 
+<b>navigatie bar toevoegen</b>
+<img width="1252" height="889" alt="Scherm­afbeelding " src="https://github.com/user-attachments/assets/e507efdc-00b6-4bc3-8508-5f22f256d677" />
 
