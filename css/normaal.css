@@ -139,7 +139,7 @@ main {
 * MARK: Section ...
 **************************/
 
-article {
+.filmposter {
   color: var(--tekst-art);
   padding: 1em;
   background-color: white;
@@ -173,33 +173,29 @@ h3 {
   color: var(--tekst);
   font-family: chewy;
   text-shadow: 2px;
-  background-attachment: fixed;
-  background: var(--aarde);
   margin-top: 0px;
   text-align: center;
-  padding-bottom: 8.5em;
-  padding-top: 1em;
+  padding: 1em;
   z-index: index 1;
   font-size: 3em;
-  border-radius: 20px 20px;
+}
+.gamesbox {
+  background-color: var(--aarde);
+  border-radius: 20px;
+  padding: 1em;
 }
 .games {
   display: grid;
-  position: relative;
   place-items: center;
-  grid-template-columns: 1fr 1fr 1fr;
   grid-template-rows: auto;
   grid-template-columns: repeat(auto-fit, minmax(200px, 14em));
   background-color: white;
-  bottom: 350px;
-  height: auto;
-  align-content: left;
-  margin-right: 3em;
-  margin-left: 3em;
-  padding-left: 10px;
+  margin: 3em;
+  padding: 1em;
+  border-radius: 20px;
 }
 .foto {
-  display: flex;
+  display: grid;
   margin: 1em 0em 1em 0em;
   height: auto;
   width: 100%;
