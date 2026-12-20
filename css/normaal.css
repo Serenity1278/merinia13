@@ -190,6 +190,7 @@ h3 {
   grid-template-rows: auto;
   grid-template-columns: repeat(auto-fit, minmax(200px, 14em));
   background-color: white;
+  height: auto;
   margin: 3em;
   padding: 1em;
   border-radius: 20px;
