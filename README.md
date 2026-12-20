@@ -72,7 +72,8 @@ f<img width="1536" height="2040" alt="WhatsApp Image 2026-11-26 at 23 35 30 (1)"
 <p> Ik heb vandaag het visual research afgemaakt. Dit had ik woensdag nog niet gedaan vanwege dat ik ziek was.
 </p>
 <img width="1470" height="956" alt="Scherm­afbeelding 2026-11-26 om 23 25 55" src="https://github.com/user-attachments/assets/3f905120-206c-4027-b5aa-eed8131f63c4" />
-
+<b>feedback</b>
+<p> Ik had feedback gekregen over dat het handig was om mijn visual reseach af te ronden</p>
 
 <h2>maandag 23 november</h2>
 <b>experimenteren met garden: gradient</b>
@@ -116,8 +117,10 @@ f<img width="1536" height="2040" alt="WhatsApp Image 2026-11-26 at 23 35 30 (1)"
 <b>schets mastersword(legend of zelda)</b>
 <img width="1470" height="956" alt="Scherm­afbeelding 2026-11-29 om 17 52 20" src="https://github.com/user-attachments/assets/4b85d58c-8db9-4efb-a5ee-1bca30197537" />
 <img width="1470" height="956" alt="Scherm­afbeelding 2026-11-29 om 18 25 30" src="https://github.com/user-attachments/assets/3f26888b-4c55-40f6-b6d5-5839770f3b83" />
+<B> feedback</B>
+<p> Om beter de website te kunnen beoordelen zou het een goed idee zijn om meer content toe te voegen. daarnaast als je webiste naar dark mode gaat verdwijnt de tekst</p>
 
-<p></p>
+
 <h2>maandag 30 november</h2>
 <b>checkout</b>
 
@@ -160,6 +163,7 @@ f<img width="1536" height="2040" alt="WhatsApp Image 2026-11-26 at 23 35 30 (1)"
 <img width="200" height="300" alt="WhatsApp Image 2026-12-07 at 13 14 52 (1)" src="https://github.com/user-attachments/assets/215650b5-e1fd-40e1-9c69-e46ca6f34559" />
 <img width="200" height="300" alt="WhatsApp Image 2026-12-07 at 13 14 52" src="https://github.com/user-attachments/assets/77761708-7bf5-41e9-b11f-11c99af4aac2" />
 <h2>maandag 7 december</h2>
+<b> checkout</b>3
 
 <h2>dinsdag 8 december</h2>
 <b>Het zwaard in het midden zetten</b>
@@ -190,6 +194,15 @@ https://github.com/user-attachments/assets/8296287e-f30d-403c-a134-cd796f06a39c
 
 
 <h2>vrijdag 11 december</h2>
+<b>feedback</b>
+<ul>
+    <li>
+        Het zou leuk zijn als er meer tekst is om uit te leggen wat twilight princess inhoud.
+    </li>
+    <li>
+        
+    </li>
+</ul>
 <b>retrospective</b>
 <img width="1600" height="1204" alt="WhatsApp Image 2026-12-15 at 22 08 23" src="https://github.com/user-attachments/assets/8c4c88b6-0859-48a0-896a-2940705cdcc6" />
 <img width="1600" height="1204" alt="WhatsApp Image 2026-12-15 at 22 08 24" src="https://github.com/user-attachments/assets/30683f5a-ba33-44aa-b8b8-f456ca4bfa8f" />
@@ -241,9 +254,20 @@ https://github.com/user-attachments/assets/8296287e-f30d-403c-a134-cd796f06a39c
     
 <h2>donderdag 17 december</h2>
 <b>navigatie bar toevoegen</b>
-<p>om naar de song tekst te gaan heb ik een navbar toegevoegt</p>
+<p>om naar de song tekst te gaan heb ik een navbar toegevoegt. </p>
 <img width="1252" height="889" alt="Scherm­afbeelding " src="https://github.com/user-attachments/assets/e507efdc-00b6-4bc3-8508-5f22f256d677" />
 <p> Zelf vond ik het beter als de navbar wat meer minimalistisch was.</p>
 <img width="1257" height="880" alt="Scherm­afbeelding 2026-12-18 om 11 25 17" src="https://github.com/user-attachments/assets/02cc2e2d-c3b8-4a96-bda3-585f9a9a9c81" />
+<H2>vrijdag 18 december</H2>
+<b> feedback</b>
 
+<b>hulp<b>
+<p> Ik had wat mooite om dit stukje tekst beter te laten werken sinds de grid niet echt goed uit kwam, ook lukt het niet om het in een article te zetten zonder dat het te klein werd. Thanja heeft geholpen om de eerste articles (favoriete series) goed aan te spreken en heeft mijn code wat verbetert om zo te zorgen dat die twee gedeeltes wat overzichtelijker werden</p>
+
+
+<h2>Zondag 20 december</h2>
+<b>achtergrond textuur toevoegen</b>
+<p> ik had vrijdag feedback gekregen over dat ik meer textuur kan toevoegen op mijn website, dus had ik een kleine test gedaan om te zien of ik de achtergrondkleur kan behouden en een foto op de achtergrond te zetten. Ook wilde ik zien of ik met de groote van de wolken illustratie kon werken om de aarde achgtergrond te maken. sinds ik niet heel zeker was over of de groote van mijn canvas (in mijn tekenapp) groot genoeg was.</p>
+<img width="1470" height="801" alt="Scherm­afbeelding 2026-12-20 om 19 56 43" src="https://github.com/user-attachments/assets/ab1a1bd6-5f4a-4494-a4d1-944f75474a19" />
+<img width="369" height="81" alt="Scherm­afbeelding 2026-12-20 om 19 56 59" src="https://github.com/user-attachments/assets/8347ff75-84d7-43ee-9b9e-7304f77ccf97" />
 
