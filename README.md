@@ -271,3 +271,14 @@ https://github.com/user-attachments/assets/8296287e-f30d-403c-a134-cd796f06a39c
 <img width="1470" height="801" alt="Scherm­afbeelding 2026-12-20 om 19 56 43" src="https://github.com/user-attachments/assets/ab1a1bd6-5f4a-4494-a4d1-944f75474a19" />
 <img width="369" height="81" alt="Scherm­afbeelding 2026-12-20 om 19 56 59" src="https://github.com/user-attachments/assets/8347ff75-84d7-43ee-9b9e-7304f77ccf97" />
 
+<h2>zondag 27 december</h2>
+<b>aarde testuur maken</b>
+<p>Ik vond het moeilijk om de kleur en vormgeving van de aarde kon weergeven. Hierdoor had ik dus wat online gekeken naar inspiratie en had mijn eerst oefen rondes gedaan</p>
+<img width="1470" height="956" alt="Scherm­afbeelding 2026-12-27 om 15 44 02" src="https://github.com/user-attachments/assets/b54d7967-b71d-4713-93b3-56e3520ddac2" />
+<img width="1470" height="956" alt="Scherm­afbeelding 2026-12-27 om 16 49 02" src="https://github.com/user-attachments/assets/a2765067-3b9a-4d50-8d09-03a9c7b5d3ac" />
+<p>deze shetsen gaven niet goed weer dat wat ik probeerde te teken aarde was, dus had ik verder online gekeken naar tutorials en voorbeelden</p>
+<img width="1433" height="478" src="https://github.com/user-attachments/assets/cb14216a-c369-4dce-814f-754d76083b04" />
+<img width="1237" height="716"  src="https://github.com/user-attachments/assets/5ebe9fd3-32c7-4dbb-9063-711ec8ecb982" />
+<p>daarna ging ik mij focussen op de stenen en </p>
+
+
